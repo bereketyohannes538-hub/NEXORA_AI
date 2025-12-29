@@ -1,0 +1,6 @@
+repo-name/
+├── index.html        ✅ (homepage)
+├── dashboard.html
+├── style.css
+├── auth.js
+└── app.js
